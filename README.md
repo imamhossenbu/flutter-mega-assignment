@@ -1,18 +1,25 @@
-# 🛍️ MegaStore — Flutter & Firebase E-Commerce App
+<div align="center">
 
-[![Flutter Version](https://img.shields.io/badge/Flutter-3.47.5-blue.svg?logo=flutter)](https://flutter.dev)
-[![Dart Version](https://img.shields.io/badge/Dart-3.13.4-0175C2.svg?logo=dart)](https://dart.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%7C%20Auth-FFA000.svg?logo=firebase)](https://firebase.google.com)
-[![Cloudinary](https://img.shields.io/badge/Cloudinary-Unsigned%20Uploads-3448C5.svg?logo=cloudinary)](https://cloudinary.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<img src="docs/images/cover.webp" width="100%" alt="MegaStore screenshots">
+
+# MegaStore
+
+**A shopping app with a customer storefront and an admin control center**
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary">
+
+</div>
+
+---
 
 A modern, full-stack **E-Commerce Application** built with **Flutter** and backed by **Firebase (Cloud Firestore + Firebase Authentication)** with **Cloudinary Image CDN** integration. 
 
 MegaStore delivers a dual-interface architecture:
 1. **Customer Storefront**: Borderless, sleek shopping experience featuring catalog exploration, instant cart adjustments, promo voucher calculations, real-time order tracking, and customer dashboard metrics.
 2. **Admin Control Center**: Comprehensive store management dashboard with live revenue metrics, inventory catalog management with quick restock, atomic order pipeline processing, voucher CRUD, and role-based user management.
-
----
 
 ## 📸 App Screenshots
 
@@ -104,13 +111,13 @@ MegaStore includes **50 pre-configured products** across 5 primary categories wi
 
 ### 🧱 4. Decoupled Repository Pattern
 All database operations are abstracted behind clean interfaces in `lib/repositories/`:
-- [`AuthRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/auth_repository.dart)
-- [`ProductRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/product_repository.dart)
-- [`OrderRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/order_repository.dart)
-- [`CategoryRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/category_repository.dart)
-- [`BrandRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/brand_repository.dart)
-- [`PromoRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/promo_repository.dart)
-- [`AddressRepository`](file:///Users/imam/flutter_mega_assignment/lib/repositories/address_repository.dart)
+- [`AuthRepository`](lib/repositories/auth_repository.dart)
+- [`ProductRepository`](lib/repositories/product_repository.dart)
+- [`OrderRepository`](lib/repositories/order_repository.dart)
+- [`CategoryRepository`](lib/repositories/category_repository.dart)
+- [`BrandRepository`](lib/repositories/brand_repository.dart)
+- [`PromoRepository`](lib/repositories/promo_repository.dart)
+- [`AddressRepository`](lib/repositories/address_repository.dart)
 
 ---
 
@@ -217,4 +224,4 @@ You can download the compiled APKs directly from this repository:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the LICENSE file for details.
